@@ -1,1 +1,2 @@
-alert("JS is connected!");
+//alert("JS is connected!");
+console.log("JS is running!");

@@ -1,1 +1,12 @@
-h1 {color: deeppink; }
+h1 {
+    color: deeppink;
+}
+
+body {
+    background: lightblue;
+}
+
+.logo {
+    width : 300px;
+    margin-bottom: 1rem;
+}
